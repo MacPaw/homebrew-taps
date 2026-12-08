@@ -3,8 +3,8 @@ class PortableMemory < Formula
 
   desc "Open, vendor-neutral .mem format and tool for AI memory"
   homepage "https://github.com/MacPaw/portable-memory"
-  url "https://files.pythonhosted.org/packages/59/58/b16209aaeb88552331a50063f43ea068d4416eb4842ca0fd6b908fca3c62/portable_memory-0.4.0.tar.gz"
-  sha256 "ba379548cd9122b0bb3ee5cfa7105e390effd7a168d89b0a1bcd2ff3639e715a"
+  url "https://files.pythonhosted.org/packages/b3/21/de414f773cddd99078d71d03ba18eaa08b8ee92d61b8e508777e8d67e40e/portable_memory-0.5.0.tar.gz"
+  sha256 "838354ebd5b964e665d09d7ab888dc1ff2d2e94b76263596cad555c8b0aa6780"
   license "MIT"
   head "https://github.com/MacPaw/portable-memory.git", branch: "main"
 
